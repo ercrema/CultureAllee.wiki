@@ -1,8 +1,10 @@
-- [ ] Figure 1 
- - [ ] 
- - [ ] 
-- [ ] Figure 1 
-- [ ] Figure 2 
-- [ ] Figure 3 
-- [ ] Figure 4 
-- [ ] Figure 5 
+- [ ] Figure 1 (Explanation of the overlap concept with parameter)
+- [ ] Figure 2 (Basin of Attractions and Time-Series) 
+ - [ ] Generate R output
+ - [ ] Combine in InkScape
+- [ ] Figure 3 (Examples of basins of attraction with some extreme settings; 2 by 2 plot)
+- [ ] Figure 4 (Core Experiment)
+ - [ ] Write Submission Code
+ - [ ] Submit code to HPC
+ - [ ] Retrieve results and plot.
+- [ ] Figure 5 (Competition)
